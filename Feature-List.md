@@ -22,8 +22,8 @@ Summary: Big, a Medium clone, is an app that allows users to post/read articles 
 - Users can edit/delete comments, and doing so deletes dependents as well
 
 ### Bonus Features 
-## - Users can search for posts
-## - Users can bookmark/save posts
-## - Users have a dashboard of liked/saved articles and a public profile view of their own articles 
-## - Users can message authors
-## - Users can filter posts by topic/category
+- Users can search for posts
+- Users can bookmark/save posts
+- Users have a dashboard of liked/saved articles and a public profile view of their own articles 
+- Users can message authors
+- Users can filter posts by topic/category
