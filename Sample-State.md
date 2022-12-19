@@ -1,4 +1,4 @@
-```
+```javascript
 {
   entities: {
     users: {
@@ -7,13 +7,13 @@
         username: "royalTee",
         name: "Alex"
       },
-      1: {
-        id: 1,
-        username: "caroSweet",
+      2: {
+        id: 2,
+        username: "caro343",
         name: "Caroline"
       },
-      1: {
-        id: 1,
+      3: {
+        id: 3,
         username: "mcqueen",
         name: "Steve"
       }
@@ -23,6 +23,8 @@
         id: 1,
         body: "lorem ipsum 1 ...",
         authorId: 1,
+        authorName: "Alex",
+        authorUsername: "royalTee", 
         form: 'blurb',
         category1: 'science',
         category2: 'technology',
@@ -33,6 +35,8 @@
         id: 2,
         body: "lorem ipsum 2 ...",
         authorId: 2,
+        authorName: "caroline",
+        authorUsername: "caro343", 
         form: 'long-form',
         category1: 'world',
         category2: 'economics',
@@ -43,6 +47,8 @@
         id: 3,
         body: "lorem ipsum 3 ...",
         authorId: 1,
+        authorName: "Alex",
+        authorUsername: "royalTee", 
         form: 'image',
         category1: 'art',
         category2: 'renaissance',
@@ -54,7 +60,9 @@
       1: {
         id: 1,
         body: "wow, great read!",
-        userId: 3,
+        authorId: 3,
+        authorName: "steve",
+        authorUsername: "mcqueen", 
         articleId: 2,
         created_at: "2022-06-24"
       }
