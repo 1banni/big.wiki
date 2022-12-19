@@ -1,10 +1,10 @@
-Welcome to the big wiki!
+Welcome to the big wiki! 
 
 # Big Proposal
 
-[HOSTING SITE]() (this link doesn't work yet: TODO)
+[HOSTING SITE]() (placeholder: TODO)
 
-+ [MVP List](mvp-list)
++ [Feature List](feature-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
