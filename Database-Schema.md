@@ -21,6 +21,7 @@
 | id          | bigint    | not null, primary key          |
 | author_id   | bigint    | not null, indexed, foreign key |
 | body        | text      | not null                       |
+| form        | text      | not null                       |
 | category1   | text      | not null                       |
 | category2   | text      |                                |
 | category3   | text      |                                |
