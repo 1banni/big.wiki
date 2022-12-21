@@ -5,7 +5,7 @@ Welcome to the big wiki!
 [HOSTING SITE]() (placeholder: TODO)
 
 + [Feature List](feature-list)
-+ [Schema](schema)
++ [Database-Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes)
 + [Backend Routes](backend-routes)
