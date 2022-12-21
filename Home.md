@@ -4,9 +4,9 @@ Welcome to the big wiki!
 
 [HOSTING SITE]() (placeholder: TODO)
 
-+ [Feature List](feature-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Backend Routes](routes)
++ [Feature List](feature-list)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
