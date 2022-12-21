@@ -5,7 +5,6 @@
 
 
 # users
-* `Get /` - `StaticPagesController#root`
 * `GET /api/users` - returns the user information (articles)
 * `POST /api/users` - signup
 
