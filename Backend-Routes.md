@@ -1,11 +1,12 @@
 # HTML
 ~~~
-* `Get /` - `StaticPagesController#root`
+
 
 
 # API Endpoints
 ~~~
 ## users
+* `Get /` - `StaticPagesController#root`
 * `GET /api/users` - returns the user information (articles)
 * `POST /api/users` - signup
 
