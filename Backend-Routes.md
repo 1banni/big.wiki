@@ -3,7 +3,6 @@
 
 
 
-# API Endpoints
 ~~~
 ## users
 * `Get /` - `StaticPagesController#root`
