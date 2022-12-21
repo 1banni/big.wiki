@@ -6,7 +6,7 @@ Welcome to the big wiki!
 
 + [Feature List](feature-list)
 + [Schema](schema)
-+ [Backend Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
 + [Wireframes](wireframes)
