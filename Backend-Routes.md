@@ -16,7 +16,7 @@
 
 ## articles
 - `GET /api/articles/:id` - returns an article
-- `GET /api/articles` - returns article subset (filtered via params)
+- `GET /api/articles` - returns article subset (filtered either by keywords or categories)
 - `POST /api/articles` - create an article
 - `PATCH /api/articles/:id` - edit an article
 - `DELETE /api/articles/:id` - delete an article
