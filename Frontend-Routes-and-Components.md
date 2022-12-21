@@ -18,7 +18,7 @@
 `/articles/:articleId`
 * ArticleShow
 
-`/articles/:articleId/new`
+`/articles/new`
 * ArticleForm
 
 `/articles/:articleId/edit`
