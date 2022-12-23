@@ -16,15 +16,15 @@
 - has_many comments
 
 ### Articles
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| ```id```         | bigint    | not null, primary key          |
-| ```category1```  | text      | not null                       |
-| ```category2```  | text      |                                |
-| ```category3```  | text      |                                |
-| ```article_id``` | bigint    | not null, indexed, foreign key |
-| ```created_at``` | datetime  | not null                       |
-| ```updated_at``` | datetime  | not null                       |
+| column name      | data type    | details                        |
+|------------------|--------------|--------------------------------|
+| ```id```         | bigint       | not null, primary key          |
+| ```title```      | text         | not null                       |
+| ```body```       | text         | not null                       |
+| ```categories``` | text (array) |                                |
+| ```article_id``` | bigint       | not null, indexed, foreign key |
+| ```created_at``` | datetime     | not null                       |
+| ```updated_at``` | datetime     | not null                       |
 - index on author_id
 - author_id references users
 - belongs_to author
@@ -44,7 +44,23 @@
 - belongs_to user
 
 
-### Likes, Dislikes, and Bookmarks Tables
+### Likes & Dislikes Table
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| ```id```         | bigint    | not null, primary key          |
+| ```user_id```    | bigint    | not null, indexed, foreign key |
+| ```article_id``` | bigint    | not null, indexed, foreign key |
+| ```liked```      | boolean   | not null                       |
+| ```disliked```   | boolean   | not null                       |
+| ```created_at``` | datetime  | not null                       |
+| ```updated_at``` | datetime  | not null                       |
+- unique constraint on [user_id, article_id] relationship
+- user_id references users
+- article_id references articles
+- belongs_to article
+- belongs_to user
+
+### Bookmarks Table
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | ```id```         | bigint    | not null, primary key          |
@@ -57,6 +73,7 @@
 - article_id references articles
 - belongs_to article
 - belongs_to user
+
 
 
 
